@@ -1,7 +1,7 @@
 # OEM 兼容性说明：NfcService / TagEndpoint 的平台差异
 
 > 本文说明 onHit 在部分 OEM 的 NFC 协议栈上初始化失败的两类原因，以及对应的兼容写法。
-> 主要针对 **使用 ST/NXP 方案、把 `NfcService` 派生为 `StNfcService` 的 ROM（例如华为 EMUI）**，
+> 主要针对 **使用 ST/NXP 方案、把 `NfcService` 派生为 `StNfcService` 的 ROM（例如华为鸿蒙 2）**，
 > 对 AOSP 行为无影响。
 
 English summary: on some OEM ROMs the NFC stack differs from AOSP in two ways — (1) `NfcApplication`
